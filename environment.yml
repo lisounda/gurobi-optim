@@ -1,0 +1,10 @@
+name: gurobi_env
+channels:
+  - gurobi
+  - conda-forge
+dependencies:
+  - python=3.10
+  - gurobi
+  - numpy
+  - pandas
+  - matplotlib

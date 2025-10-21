@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter (au cas où)
+.ipynb_checkpoints/
+*.ipynb_convert*
+
+# OS / IDE
+.DS_Store
+.vscode/
+
+# Gurobi (ne jamais committer la licence)
+gurobi.lic
+.gurobi/
